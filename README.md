@@ -1,3 +1,9 @@
+# GitHub Repository & Issue Explorer
+
+**Live Demo:** https://cute-stardust-093b36.netlify.app
+**Tech Stack:** HTML5, CSS3, Vanilla JavaScript (`Fetch API`, `Async/Await`, `sessionStorage`), GitHub REST API
+
+
 A responsive client-side dashboard for searching public GitHub repositories and inspecting open issues, built with resilient asynchronous error handling, debounced input, and session-level response caching.
 
 ## Key Engineering Features
