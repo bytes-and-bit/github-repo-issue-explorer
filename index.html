@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Repo &amp; Issue Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="explorer">
+    <header class="header">
+      <div>
+        <p class="eyebrow">Async JavaScript &amp; API Resilience</p>
+        <h1>GitHub Repository &amp; Issue Explorer</h1>
+      </div>
+      <p class="lead">
+        Search public GitHub repositories with debounced input, cached responses, and resilient error recovery across loading, empty, and rate-limit states.
+      </p>
+    </header>
+
+    <section class="panel controls-panel" aria-label="Search controls">
+      <form id="searchForm" class="search-row">
+        <label for="repoQuery" class="sr-only">Search GitHub repositories</label>
+        <input
+          id="repoQuery"
+          type="search"
+          placeholder="Search repositories (e.g., react, vite, tailwind)..."
+          autocomplete="off"
+        />
+        <button type="submit" class="btn primary">Search</button>
+      </form>
+
+      <div class="meta-bar">
+        <span id="cacheStatus" class="muted">Cache: Ready</span>
+        <button type="button" id="clearCacheBtn" class="btn ghost">Clear Session Cache</button>
+      </div>
+    </section>
+
+    <section class="workspace" aria-label="Repositories and issues">
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Repositories</h2>
+          <span id="repoCountBadge" class="badge">0</span>
+        </div>
+        <div id="repoStateContainer" aria-live="polite"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h2 id="issuesHeading">Open Issues</h2>
+          <span id="issueCountBadge" class="badge">0</span>
+        </div>
+        <div id="issueStateContainer" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
